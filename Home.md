@@ -6,4 +6,4 @@ Welcome to the openbill-core wiki!
 2. openbill-ruby - модуль для работы с биллингом из ruby.
 3. openbill-admin - web-интерфейс
 4. openbill-api - Сервер API, с которым будут работать все внешние модули (openbill-ruby, openbill-admin).
-5. openbill-callback - Сервер callback-ов.
+5. openbill-webhooks - Сервер webhook-ов.
